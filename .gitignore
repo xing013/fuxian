@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Datasets
+DataSets/
+
+# Checkpoints & pretrained weights
+saveModels/
+**/saveModels/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+*.h5
+*.pb
+
+# Experiment outputs (images, large artifacts)
+runs/
+outputs/
+logs/
+wandb/
+tensorboard/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Optional: keep README assets; ignore other large media if added later
+# *.jpg
+# *.png
