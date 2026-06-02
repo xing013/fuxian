@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+
+# IDE / editor
+.vscode/
+.idea/
+.cursor/
+*.swp
+*.swo
+
+# Model checkpoints & weights
+weights/
+weights_*/
+best_weights/
+*.pth
+*.pt
+*.pth.tar
+*.ckpt
+*.safetensors
+*.onnx
+*.h5
+*.pb
+*.tflite
+
+# Datasets
+data/
+
+# Experiment outputs & test images
+results/
+runs/
+test/
+
+# Logs & TensorBoard
+logs_train/
+*.log
+events.out.tfevents.*
+
+# Archives & large documents
+*.pdf
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
